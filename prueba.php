@@ -14,7 +14,7 @@
 <body>
 <h1>Respuesta generada en el servidor</h1>
 <p>Fecha: <?php echo date("c"); ?></p>
->>>>>>> pr-rubedajh
+
 </body>
 
 </html>
