@@ -22,5 +22,6 @@
 <html lang="es"><meta charset="utf-8"><title>Prueba PHP</title>
 <body><h1>Respuesta generada en el servidor</h1>
 <!-- Prueba de ejecucion PHP verificada por Alberto -->
+<!-- Prueba de ejecucion PHP verificada por Maria Navarro (Marianmi28) -->
 <p>Fecha: <?php echo date("c"); ?></p></body></html>
 
