@@ -23,6 +23,7 @@
 <body><h1>Respuesta generada en el servidor</h1>
 <!-- Prueba de ejecucion PHP verificada por Alberto -->
 <!-- Prueba de ejecucion PHP verificada por Maria Navarro (Marianmi28) -->
+ <!-- Prueba de ejecucion PHP verificada por Angel -->
 <p>Fecha: <?php echo date("c"); ?></p></body></html>
 
 <!-- Prueba de ejecucion PHP verificada por Leyre -->
